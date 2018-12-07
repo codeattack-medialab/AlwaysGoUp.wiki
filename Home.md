@@ -27,7 +27,7 @@ El mapa conviene hacerlo **después** de que la parte artística esté avanzada,
 * [ ] Tileset definitivo.
 * [ ] Primera versión de la escena de comienzo de juego (Start).
 * [ ] Primera versión de la escena HUD con el marcador de puntuación.
-* [ ] Final de partida cuando es cerdito es alcanzado por el fuego.
+* [ ] Final de partida cuando el cerdito es alcanzado por el fuego.
 
 ## Descargas
 
