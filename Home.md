@@ -18,7 +18,7 @@ El mapa conviene hacerlo **después** de que la parte artística esté avanzada,
 | Global                  | Roberto          |
 | Start                   | Rubén            |
 | Game                    | Rubén            | Edición del mapa (nodo TileMap).
-| End                     | ?                |
+| End                     | Fran             |
 | JumpPad                 | Roberto          |
 | Script game.gd          | Roberto          |
 
