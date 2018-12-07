@@ -28,3 +28,9 @@ El mapa conviene hacerlo **después** de que la parte artística esté avanzada,
 * [ ] Primera versión de la escena de comienzo de juego (Start).
 * [ ] Primera versión de la escena HUD con el marcador de puntuación.
 * [ ] Final de partida cuando es cerdito es alcanzado por el fuego.
+
+## Descargas
+
+| Versión | Fecha | Notas
+| ------- | ----- | -----
+| [Dev#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181207.zip) | 2018.12.07 | Primera revisión, es la base para el desarrollo posterior.
