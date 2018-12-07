@@ -24,7 +24,7 @@ El mapa conviene hacerlo **después** de que la parte artística esté avanzada,
 
 ## Objetivos a corto plazo
 
-* Tileset definitivo.
-* Primera versión de la escena de comienzo de juego (Start).
-* Primera versión de la escena HUD con el marcador de puntuación.
-* Final de partida cuando es cerdito es alcanzado por el fuego.
+* [ ] Tileset definitivo.
+* [ ] Primera versión de la escena de comienzo de juego (Start).
+* [ ] Primera versión de la escena HUD con el marcador de puntuación.
+* [ ] Final de partida cuando es cerdito es alcanzado por el fuego.
