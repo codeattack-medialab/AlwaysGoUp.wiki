@@ -7,7 +7,9 @@ La resolución de la pantalla de juego es de 1280x720.
 
 La zona de juego está limitada a 1408 pixels de ancho.
 
-El mapa conviene hacerlo **después** de que la parte artística esté avanzada, porque el tileset actual es provisional. Se pueden ir haciendo bocetos y probando cosas en el mapa, pero habrá que volver a crearlo cuando cambiemos el tileset por el definitivo.
+Está disponible el nuevo tileset. Para crear el mapa, hay que eliminar el nodo TileMap antiguo, crear un nuevo y asignar el recurso Tileset2.tres. Las piezas no se deben invertir ni rotar, porque el diseño tiene efecto de sombreado y sólo queda bien en su posición original. Se puede poner alguna rampa pero es preferible utilizar piezas cuadradas en las plataformas para favorecer la mecánica de saltos continuos (además, el deslizamiento por rampas no está muy afinado en el script).
+
+![](http://games.zenvoid.org/always-go-up/ejemplo-tileset.png)
 
 ## Asignación de escenas
 
@@ -25,13 +27,13 @@ El mapa conviene hacerlo **después** de que la parte artística esté avanzada,
 
 ## Objetivos a corto plazo
 
-* [x] Tileset definitivo.
 * [ ] Primera versión de la escena de comienzo de juego (Start).
 * [ ] Primera versión de la escena HUD con el marcador de puntuación.
-* [x] Final de partida cuando el cerdito es alcanzado por el fuego.
+* [ ] Crear el array de mejores puntuaciones en el script Global.gd.
 
 ## Descargas
 
 | Versión | Fecha | Notas
 | ------- | ----- | -----
 | [Dev#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181207.zip) | 2018.12.07 | Primera revisión, es la base para el desarrollo posterior.
+| [Dev#2](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181208-Dev3.zip) | 2018.12.08 | Tileset definitivo. Final de partida cuando el fuego alcanza al cerdito y efectos especiales. Convertido el script Golbal.gd en un "Sigleton" y eliminada la escena Global.tscn. Función global para cambiar de escena.
