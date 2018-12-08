@@ -5,7 +5,7 @@
 
 La resolución de la pantalla de juego es de 1280x720.
 
-La zona de juego está limitada a 1408 pixels de ancho.
+La zona de juego está limitada a 1408 pixels de ancho (22 piezas).
 
 Está disponible el nuevo tileset. Para crear el mapa, hay que eliminar el nodo TileMap antiguo, crear un nuevo y asignar el recurso Tileset2.tres. Las piezas no se deben invertir ni rotar, porque el diseño tiene efecto de sombreado y sólo queda bien en su posición original. Se puede poner alguna rampa pero es preferible utilizar piezas cuadradas en las plataformas para favorecer la mecánica de saltos continuos (además, el deslizamiento por rampas no está muy afinado en el script).
 
