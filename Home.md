@@ -11,16 +11,17 @@ El mapa conviene hacerlo **después** de que la parte artística esté avanzada,
 
 ## Asignación de escenas
 
-| Escena                  | Reservada por... | Notas
+| Escena / Recurso        | Reservado por... | Notas
 | ----------------------- | ---------------- | -----
 | HUD                     | Fran             |
 | Character               | Roberto          |
-| Global                  | Roberto          |
+| Script Global.gd        | Roberto          |
 | Start                   | Rubén            |
-| Game                    | Rubén            | Edición del mapa (nodo TileMap).
+| Game.tscn               | Rubén            | Edición del mapa (nodo TileMap)
+| Script game.gd          | Roberto          |
 | End                     | Fran             |
 | JumpPad                 | Roberto          |
-| Script game.gd          | Roberto          |
+| project.godot           | Roberto          | Project Settings
 
 ## Objetivos a corto plazo
 
