@@ -9,6 +9,8 @@ La zona de juego está limitada a 1408 pixels de ancho.
 
 Está disponible el nuevo tileset. Para crear el mapa, hay que eliminar el nodo TileMap antiguo, crear un nuevo y asignar el recurso Tileset2.tres. Las piezas no se deben invertir ni rotar, porque el diseño tiene efecto de sombreado y sólo queda bien en su posición original. Se puede poner alguna rampa pero es preferible utilizar piezas cuadradas en las plataformas para favorecer la mecánica de saltos continuos (además, el deslizamiento por rampas no está muy afinado en el script).
 
+Para la transición de escenas, hay que llamar a la función Global.go_to_scene, pasando como parámetro la ruta de la nueva escena. Por ejemplo, cuando la escena Start termina tiene que dar paso a la escena Game: Global.go_to_scene("res://Game.tscn")
+
 ![](http://games.zenvoid.org/always-go-up/ejemplo-tileset.png)
 
 ## Asignación de escenas
