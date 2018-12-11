@@ -21,7 +21,8 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 | Character               | Roberto          |
 | Script Global.gd        | Roberto          |
 | Start                   | Rubén            |
-| Game.tscn               | Rubén            | Edición del mapa (nodo TileMap)
+| Game.tscn               | Roberto          |
+| Game.tscn               | Rubén            | Nodo TileMap, se instanciará desde una escena separada
 | Script game.gd          | Roberto          |
 | End                     | Fran             |
 | JumpPad                 | Roberto          |
@@ -29,6 +30,7 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 
 ## Objetivos a corto plazo
 
+* [x] Fondo definitivo.
 * [ ] Primera versión de la escena de comienzo de juego (Start).
 * [ ] Primera versión de la escena HUD con el marcador de puntuación.
 * [ ] Crear el array de mejores puntuaciones en el script Global.gd.
