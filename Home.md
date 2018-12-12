@@ -31,7 +31,7 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 ## Objetivos a corto plazo
 
 * [ ] Primera versión de la escena de comienzo de juego (Start).
-* [ ] Primera versión de la escena HUD con el marcador de puntuación.
+* [x] Primera versión de la escena HUD con el marcador de puntuación.
 * [ ] Crear el array de mejores puntuaciones en el script Global.gd.
 * [ ] Final de juego cuando el jugador llega a la cima. Aplausos o alguna indicación de victoria.
 
