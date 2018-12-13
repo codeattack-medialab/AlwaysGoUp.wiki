@@ -36,6 +36,8 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 
 ## Descargas
 
+### Código fuente
+
 | Versión | Fecha | Notas
 | ------- | ----- | -----
 | [Dev#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181207.zip) | 2018.12.07 | Primera revisión, es la base para el desarrollo posterior.
@@ -43,3 +45,11 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 | [Dev#3](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181211-Dev3.zip) | 2018.12.11 | Fondo definitivo.
 | [Dev#4](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181213-Dev4.zip) | 2018.12.13 | Escena de comienzo, HUD con marcadores de tiempo y puntuación, nuevo mapa
 | [Beta#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181214-Beta1.zip) | 2018.12.14 | Escena final con las mejores puntuaciones. Nuevos sonidos y música.
+
+### Ejecutables
+
+| Versión | Sistema |
+| ------- | ------- |
+| [Beta#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp_Beta1_Linux.tar.xz) | Linux 64
+| [Beta#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp_Beta1_Windows.zip) | Windows 64
+| [Beta#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp_Beta1_MacOSX.zip) | MacOS X
