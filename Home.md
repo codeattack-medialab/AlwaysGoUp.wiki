@@ -31,7 +31,7 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 ## Objetivos a corto plazo
 
 * [ ] Final de juego cuando el jugador llega a la cima. Aplausos o alguna indicación de victoria.
-* [ ] Resaltar la última puntuación en la table de puntuaciones.
+* [ ] Resaltar la última puntuación en la tabla de puntuaciones.
 * [ ] Pruebas y corrección de errores.
 
 ## Descargas
