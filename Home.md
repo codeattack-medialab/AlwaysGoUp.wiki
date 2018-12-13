@@ -30,7 +30,7 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 
 ## Objetivos a corto plazo
 
-* [ ] Primera versión de la escena de comienzo de juego (Start).
+* [x] Primera versión de la escena de comienzo de juego (Start).
 * [x] Primera versión de la escena HUD con el marcador de puntuación.
 * [ ] Crear el array de mejores puntuaciones en el script Global.gd.
 * [ ] Final de juego cuando el jugador llega a la cima. Aplausos o alguna indicación de victoria.
@@ -42,3 +42,4 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 | [Dev#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181207.zip) | 2018.12.07 | Primera revisión, es la base para el desarrollo posterior.
 | [Dev#2](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181208-Dev2.zip) | 2018.12.08 | Tileset definitivo. Final de partida cuando el fuego alcanza al cerdito y efectos especiales. Convertido el script Golbal.gd en un "Singleton" y eliminada la escena Global.tscn. Función global para cambiar de escena.
 | [Dev#3](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181211-Dev3.zip) | 2018.12.11 | Fondo definitivo.
+| [Dev#4](http://games.zenvoid.org/always-go-up/AlwaysGoUp-20181213-Dev4.zip) | 2018.12.13 | Escena de comienzo, HUD con marcadores de tiempo y puntuación, nuevo mapa
