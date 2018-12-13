@@ -19,7 +19,7 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 | ----------------------- | ---------------- | -----
 | HUD                     | Fran             |
 | Character               | Roberto          |
-| Script Global.gd        | Roberto          |
+| Script Global.gd        | Fran             |
 | Start                   | Rubén            |
 | Game.tscn               | Roberto          |
 | Game.tscn               | Rubén            | Nodo TileMap, se instanciará desde una escena separada
