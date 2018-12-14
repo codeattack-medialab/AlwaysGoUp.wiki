@@ -42,6 +42,5 @@ Para la transición de escenas, hay que llamar a la función Global.go_to_scene,
 
 | Versión | Sistema |
 | ------- | ------- |
-| [Beta#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp_Beta1_Linux.tar.xz) | Linux 64
-| [Beta#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp_Beta1_Windows.zip) | Windows 64
-| [Beta#1](http://games.zenvoid.org/always-go-up/AlwaysGoUp_Beta1_MacOSX.zip) | MacOS X
+| [Beta#2](http://games.zenvoid.org/always-go-up/AlwaysGoUp_Beta2_Linux.tar.xz) | Linux 64
+| [Beta#2](http://games.zenvoid.org/always-go-up/AlwaysGoUp_Beta2_Windows.zip) | Windows 64
